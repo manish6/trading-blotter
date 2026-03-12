@@ -48,4 +48,14 @@ Client Order
    → Algo Order
        → Market Orders
 
+Angular UI
+   │
+   │ REST API
+   ▼
+Node.js / Express Server
+   │
+   │ Data Provider
+   ▼
+Mock Order Generator / MongoDB
+
 Market orders are loaded only when selecting a client or algo order to maintain UI performance.
